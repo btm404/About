@@ -2,7 +2,7 @@
 
 Wer hinter btm404 steckt und warum es hier keine Werbung, kein Tracking und keine Cookies gibt – als Laufschrift mit Vorspann und Logo, in einem einzelnen HTML-Dokument, ohne Server, ohne Tracking, ohne externe Abhängigkeiten.
 
-**Live:** https://btm404.github.io/About/
+**Live:** https://www.btm404.de/About/
 
 ---
 
@@ -43,5 +43,6 @@ Siehe [OFL.txt](OFL.txt).
 
 ---
 
-© 2026 tangomike. Alle Rechte vorbehalten. Siehe [LICENSE](LICENSE).
-[Übersicht & Datenschutz](https://btm404.github.io/)
+© 2026 tangomike. Alle Rechte vorbehalten – auch an Logo, Favicon, Grafiken, Texten und Gestaltung sowie an den Zeichen „btm404“ und „tangomike“; jede Verwendung, auch auszugsweise oder zum Training von Software, nur mit schriftlicher Genehmigung. Siehe [LICENSE](LICENSE).
+Privates, nicht kommerzielles Angebot. Kontakt, Lob und Tadel: operator@btm404.de
+[Übersicht & Datenschutz](https://www.btm404.de/)
