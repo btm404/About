@@ -13,6 +13,7 @@ Wer hinter btm404 steckt und warum es hier keine Werbung, kein Tracking und kein
 | **Vorspann** | „Spruch Anfang.“ und ein stehender Einleitungssatz, danach fliegt das Logo btm404 ins Dunkel |
 | **Laufschrift** | Text läuft schräg und sehr langsam über ein Sternenfeld, Schluss mit „Spruch Ende.“ |
 | **Bedienung** | „Anhalten“, „Von vorn“ und „Ruhig lesen“ (ganzer Text ohne Bewegung) |
+| **Ideen-Briefkasten** | Ideen für neue Rechner und Spiele oder gefundene Fehler per E-Mail einwerfen – der Knopf öffnet das eigene Mailprogramm |
 | **Barrierearm** | Bei „reduzierte Bewegung“ erscheinen Logo und Text sofort ruhig; vollständig per Tastatur bedienbar |
 
 ---
@@ -20,6 +21,7 @@ Wer hinter btm404 steckt und warum es hier keine Werbung, kein Tracking und kein
 ## Bedienung
 
 Vorspann, Logo und Laufschrift starten beim Aufruf von selbst und dauern gut drei Minuten. „Anhalten“ hält sie an, „Von vorn“ startet sie neu, „Ruhig lesen“ zeigt den ganzen Text auf einmal.
+„Idee einwerfen“ öffnet das eigene Mailprogramm mit einer neuen Nachricht an operator@btm404.de; erst beim Absenden werden E-Mail-Adresse und Inhalt übermittelt.
 Die Seite speichert und überträgt nichts.
 
 ---
