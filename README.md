@@ -13,6 +13,7 @@ Wer hinter btm404 steckt und warum es hier keine Werbung, kein Tracking und kein
 | **Vorspann** | „Spruch Anfang.“ und ein stehender Einleitungssatz, danach fliegt das Logo btm404 ins Dunkel |
 | **Laufschrift** | Text läuft schräg und sehr langsam über ein Sternenfeld, Schluss mit „Spruch Ende.“ |
 | **Bedienung** | „Anhalten“, „Von vorn“ und „Ruhig lesen“ (ganzer Text ohne Bewegung) |
+| **Eine Maschine hat sich umgesehen** | Gekennzeichnete Zitate aus einer angefragten Bewertung dieser Seiten, mit Kommentaren; ein Teil zum Aufklappen |
 | **Ideen-Briefkasten** | Ideen für neue Rechner und Spiele oder gefundene Fehler per E-Mail einwerfen – der Knopf öffnet das eigene Mailprogramm |
 | **Barrierearm** | Bei „reduzierte Bewegung“ erscheinen Logo und Text sofort ruhig; vollständig per Tastatur bedienbar |
 
