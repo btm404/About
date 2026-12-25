@@ -10,10 +10,11 @@ Wer hinter btm404 steckt und warum es hier keine Werbung, kein Tracking und kein
 
 | Bereich | Funktion |
 |---------|----------|
+| **Heimkino** | Die Seite ist ein Zimmer im Haus der Startseite: Vorhang über der Bühne, davor eine Sesselreihe mit Zuschauer |
 | **Vorspann** | „Spruch Anfang.“ und ein stehender Einleitungssatz, danach fliegt das Logo btm404 ins Dunkel |
 | **Laufschrift** | Text läuft schräg und sehr langsam über ein Sternenfeld, Schluss mit „Spruch Ende.“ |
 | **Bedienung** | „Anhalten“, „Von vorn“ und „Ruhig lesen“ (ganzer Text ohne Bewegung) |
-| **Eine Maschine hat sich umgesehen** | Gekennzeichnete Zitate aus einer angefragten Bewertung dieser Seiten, mit Kommentaren; ein Teil zum Aufklappen |
+| **Eine Maschine hat sich umgesehen** | Gekennzeichnete Zitate aus einer angefragten Bewertung dieser Seiten, mit Kommentaren; ein Teil zum Aufklappen; darüber eine kleine Szene mit Roboter und Dachs |
 | **Ideen-Briefkasten** | Ideen für neue Rechner und Spiele oder gefundene Fehler per E-Mail einwerfen – der Knopf öffnet das eigene Mailprogramm |
 | **Barrierearm** | Bei „reduzierte Bewegung“ erscheinen Logo und Text sofort ruhig; vollständig per Tastatur bedienbar |
 
@@ -31,6 +32,7 @@ Die Seite speichert und überträgt nichts.
 
 - Eine einzige HTML-Datei, reines HTML/CSS, kein JavaScript, keine Frameworks.
 - Vorspann, Logo, Laufschrift, Sterne und Filmkorn rein per CSS.
+- Bilder (Vorhang, Sesselreihe, Szene, Garten) selbst in 3D gebaut und berechnet, direkt eingebettet.
 - Keine Cookies, keine Speicherung auf dem Gerät, kein Tracking.
 - Strenge Content Security Policy: Die Seite darf nichts von außen nachladen.
 - Hell- und Dunkelmodus (folgt der Geräteeinstellung, im Zahnrad umschaltbar); die Bühne der Laufschrift bleibt immer dunkel.
